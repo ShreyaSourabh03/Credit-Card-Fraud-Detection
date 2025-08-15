@@ -1,8 +1,8 @@
 # 💳 Credit Card Fraud Detection
 
-> **Detecting fraudulent transactions using Machine Learning**
+>  **Detecting fraudulent transactions using Machine Learning**
 
-> Logistic Regression | SMOTE | ROC-AUC Analysis | Robust Scaling
+>  Logistic Regression | SMOTE | ROC-AUC Analysis | Robust Scaling
 
 ---
 
